@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "backend", "runtimeExecutable": "D:\BTP\BTP\HyperMineral\.venv\Scripts\python.exe", "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--port", "8000", "--app-dir", "D:\BTP\BTP\HyperMineral\backend"], "port": 8000 },
+    { "name": "frontend", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "D:\BTP\BTP\HyperMineral\frontend", "run", "dev"], "port": 5173 }
+  ]
+}

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-navy-950: #070d18;
+  --color-navy-900: #0b1424;
+  --color-navy-850: #0f1a2b;
+  --color-navy-800: #142238;
+  --color-navy-700: #1d2f4a;
+  --color-navy-600: #2a4063;
+  --color-teal-accent: #2bb3a3;
+  --color-ink-1: #e8edf4;
+  --color-ink-2: #a9b4c4;
+  --color-ink-3: #74829a;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-navy-950);
+  color: var(--color-ink-1);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color-scheme: dark;
+}
+
+/* Raster images of the scene: never smooth pixels. */
+img.pixelated, canvas.pixelated { image-rendering: pixelated; }
+
+.leaflet-container { background: var(--color-navy-900); }
+
+input, select, textarea {
+  background: var(--color-navy-900);
+  border: 1px solid var(--color-navy-600);
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: var(--color-ink-1);
+}
+input:focus, select:focus { outline: 2px solid var(--color-teal-accent); outline-offset: -1px; }

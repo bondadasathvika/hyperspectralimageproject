@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data (large) - originals in dataset/ are kept separately
+backend/uploads/
+backend/saved_models/
+backend/results/
+dataset/spectral_library/user/
+dataset/satellite/
+*.nc
+*.he5
+*.SAFE/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Large original data files (download separately, see README)
+dataset/Cuprite/*.mat
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+dataset/demo/

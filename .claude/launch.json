@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "viewer-backend",
+      "runtimeExecutable": "D:/BTP/BTP/HyperMineral/.venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--port", "8010", "--app-dir", "D:/BTP/BTP/HyperMineral/backend"],
+      "port": 8010,
+      "autoPort": false
+    },
+    {
+      "name": "viewer-frontend",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["D:/BTP/BTP/HyperMineral/frontend/node_modules/vite/bin/vite.js", "D:/BTP/BTP/HyperMineral/frontend", "--port", "5174", "--strictPort"],
+      "env": { "API_TARGET": "http://127.0.0.1:8010" },
+      "port": 5174
+    }
+  ]
+}
